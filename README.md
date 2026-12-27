@@ -4,8 +4,8 @@ America's wheat harvest peaked in 1981. India now grows twice as much, and Russi
 
 - **America has given up half its wheat land.** It harvested 76 million tonnes from 33 million hectares in 1981, and 54 million from 16 million in 2024.
 - **India went from a third of America's harvest in 1961 to twice as much:** 113 million tonnes in 2024.
-- **Russia passed America in 2014** and has stayed ahead.
-- **China grows the most, 140 million tonnes,** on less land than in 1961. Each hectare now gives more than ten times as much.
+- **Russia pulled ahead of America in 2014** and has stayed there.
+- **China grows the most, 140 million tonnes,** on less land than in 1961. Back then an American hectare gave three times as much wheat as a Chinese one. Now China's gives 70% more.
 
 ## Data
 

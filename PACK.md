@@ -4,7 +4,7 @@ url: https://datahub.io/core/wheat-production
 image: chart.png
 alt: Line chart of wheat harvested in the United States, India and Russia, 1961 to 2024. The United States peaks at 76 million tonnes in 1981 and falls to 54 million. India reaches 113 million and Russia 83 million. Source, FAO.
 utm_campaign: wheat_production
-factcheck: PENDING
+factcheck: independent agent, 27 December 2026
 ---
 
 # Promotion pack: wheat-production
