@@ -1,0 +1,240 @@
+fao_code,m49,name,kind,iso3
+1,051,Armenia,country,ARM
+2,004,Afghanistan,country,AFG
+3,008,Albania,country,ALB
+4,012,Algeria,country,DZA
+7,024,Angola,country,AGO
+8,028,Antigua and Barbuda,country,ATG
+9,032,Argentina,country,ARG
+10,036,Australia,country,AUS
+11,040,Austria,country,AUT
+12,044,Bahamas,country,BHS
+13,048,Bahrain,country,BHR
+14,052,Barbados,country,BRB
+15,058,Belgium-Luxembourg,former,
+16,050,Bangladesh,country,BGD
+18,064,Bhutan,country,BTN
+19,068,Bolivia (Plurinational State of),country,BOL
+20,072,Botswana,country,BWA
+21,076,Brazil,country,BRA
+23,084,Belize,country,BLZ
+25,090,Solomon Islands,country,SLB
+26,096,Brunei Darussalam,country,BRN
+27,100,Bulgaria,country,BGR
+28,104,Myanmar,country,MMR
+29,108,Burundi,country,BDI
+32,120,Cameroon,country,CMR
+33,124,Canada,country,CAN
+35,132,Cabo Verde,country,CPV
+37,140,Central African Republic,country,CAF
+38,144,Sri Lanka,country,LKA
+39,148,Chad,country,TCD
+40,152,Chile,country,CHL
+41,156,"China, mainland",country,CHN
+44,170,Colombia,country,COL
+45,174,Comoros,country,COM
+46,178,Congo,country,COG
+47,184,Cook Islands,country,COK
+48,188,Costa Rica,country,CRI
+49,192,Cuba,country,CUB
+50,196,Cyprus,country,CYP
+51,200,Czechoslovakia,former,
+52,031,Azerbaijan,country,AZE
+53,204,Benin,country,BEN
+54,208,Denmark,country,DNK
+55,212,Dominica,country,DMA
+56,214,Dominican Republic,country,DOM
+57,112,Belarus,country,BLR
+58,218,Ecuador,country,ECU
+59,818,Egypt,country,EGY
+60,222,El Salvador,country,SLV
+61,226,Equatorial Guinea,country,GNQ
+62,230,Ethiopia PDR,former,
+63,233,Estonia,country,EST
+64,234,Faroe Islands,country,FRO
+66,242,Fiji,country,FJI
+67,246,Finland,country,FIN
+68,250,France,country,FRA
+69,254,French Guiana,country,GUF
+70,258,French Polynesia,country,PYF
+72,262,Djibouti,country,DJI
+73,268,Georgia,country,GEO
+74,266,Gabon,country,GAB
+75,270,Gambia,country,GMB
+79,276,Germany,country,DEU
+80,070,Bosnia and Herzegovina,country,BIH
+81,288,Ghana,country,GHA
+84,300,Greece,country,GRC
+86,308,Grenada,country,GRD
+87,312,Guadeloupe,country,GLP
+89,320,Guatemala,country,GTM
+90,324,Guinea,country,GIN
+91,328,Guyana,country,GUY
+93,332,Haiti,country,HTI
+95,340,Honduras,country,HND
+96,344,"China, Hong Kong SAR",country,HKG
+97,348,Hungary,country,HUN
+98,191,Croatia,country,HRV
+99,352,Iceland,country,ISL
+100,356,India,country,IND
+101,360,Indonesia,country,IDN
+102,364,Iran (Islamic Republic of),country,IRN
+103,368,Iraq,country,IRQ
+104,372,Ireland,country,IRL
+105,376,Israel,country,ISR
+106,380,Italy,country,ITA
+107,384,Côte d'Ivoire,country,CIV
+108,398,Kazakhstan,country,KAZ
+109,388,Jamaica,country,JAM
+110,392,Japan,country,JPN
+112,400,Jordan,country,JOR
+113,417,Kyrgyzstan,country,KGZ
+114,404,Kenya,country,KEN
+115,116,Cambodia,country,KHM
+116,408,Democratic People's Republic of Korea,country,PRK
+117,410,Republic of Korea,country,KOR
+118,414,Kuwait,country,KWT
+119,428,Latvia,country,LVA
+120,418,Lao People's Democratic Republic,country,LAO
+121,422,Lebanon,country,LBN
+122,426,Lesotho,country,LSO
+123,430,Liberia,country,LBR
+124,434,Libya,country,LBY
+126,440,Lithuania,country,LTU
+129,450,Madagascar,country,MDG
+130,454,Malawi,country,MWI
+131,458,Malaysia,country,MYS
+132,462,Maldives,country,MDV
+133,466,Mali,country,MLI
+134,470,Malta,country,MLT
+135,474,Martinique,country,MTQ
+136,478,Mauritania,country,MRT
+137,480,Mauritius,country,MUS
+138,484,Mexico,country,MEX
+141,496,Mongolia,country,MNG
+143,504,Morocco,country,MAR
+144,508,Mozambique,country,MOZ
+145,583,Micronesia (Federated States of),country,FSM
+146,498,Republic of Moldova,country,MDA
+147,516,Namibia,country,NAM
+149,524,Nepal,country,NPL
+150,528,Netherlands (Kingdom of the),country,NLD
+153,540,New Caledonia,country,NCL
+154,807,North Macedonia,country,MKD
+155,548,Vanuatu,country,VUT
+156,554,New Zealand,country,NZL
+157,558,Nicaragua,country,NIC
+158,562,Niger,country,NER
+159,566,Nigeria,country,NGA
+160,570,Niue,country,NIU
+162,578,Norway,country,NOR
+165,586,Pakistan,country,PAK
+166,591,Panama,country,PAN
+167,203,Czechia,country,CZE
+168,598,Papua New Guinea,country,PNG
+169,600,Paraguay,country,PRY
+170,604,Peru,country,PER
+171,608,Philippines,country,PHL
+173,616,Poland,country,POL
+174,620,Portugal,country,PRT
+175,624,Guinea-Bissau,country,GNB
+176,626,Timor-Leste,country,TLS
+177,630,Puerto Rico,country,PRI
+178,232,Eritrea,country,ERI
+179,634,Qatar,country,QAT
+181,716,Zimbabwe,country,ZWE
+182,638,Réunion,country,REU
+183,642,Romania,country,ROU
+184,646,Rwanda,country,RWA
+185,643,Russian Federation,country,RUS
+186,891,Serbia and Montenegro,former,
+188,659,Saint Kitts and Nevis,country,KNA
+189,662,Saint Lucia,country,LCA
+191,670,Saint Vincent and the Grenadines,country,VCT
+193,678,Sao Tome and Principe,country,STP
+194,682,Saudi Arabia,country,SAU
+195,686,Senegal,country,SEN
+196,690,Seychelles,country,SYC
+197,694,Sierra Leone,country,SLE
+198,705,Slovenia,country,SVN
+199,703,Slovakia,country,SVK
+200,702,Singapore,country,SGP
+201,706,Somalia,country,SOM
+202,710,South Africa,country,ZAF
+203,724,Spain,country,ESP
+206,736,Sudan (former),former,
+207,740,Suriname,country,SUR
+208,762,Tajikistan,country,TJK
+209,748,Eswatini,country,SWZ
+210,752,Sweden,country,SWE
+211,756,Switzerland,country,CHE
+212,760,Syrian Arab Republic,country,SYR
+213,795,Turkmenistan,country,TKM
+214,158,"China, Taiwan Province of",country,TWN
+215,834,United Republic of Tanzania,country,TZA
+216,764,Thailand,country,THA
+217,768,Togo,country,TGO
+219,776,Tonga,country,TON
+220,780,Trinidad and Tobago,country,TTO
+221,512,Oman,country,OMN
+222,788,Tunisia,country,TUN
+223,792,Türkiye,country,TUR
+225,784,United Arab Emirates,country,ARE
+226,800,Uganda,country,UGA
+228,810,USSR,former,
+229,826,United Kingdom of Great Britain and Northern Ireland,country,GBR
+230,804,Ukraine,country,UKR
+231,840,United States of America,country,USA
+233,854,Burkina Faso,country,BFA
+234,858,Uruguay,country,URY
+235,860,Uzbekistan,country,UZB
+236,862,Venezuela (Bolivarian Republic of),country,VEN
+237,704,Viet Nam,country,VNM
+238,231,Ethiopia,country,ETH
+244,882,Samoa,country,WSM
+248,890,Yugoslav SFR,former,
+249,887,Yemen,country,YEM
+250,180,Democratic Republic of the Congo,country,COD
+251,894,Zambia,country,ZMB
+255,056,Belgium,country,BEL
+256,442,Luxembourg,country,LUX
+272,688,Serbia,country,SRB
+273,499,Montenegro,country,MNE
+276,729,Sudan,country,SDN
+277,728,South Sudan,country,SSD
+299,275,Palestine,country,PSE
+351,159,China,combined area,
+5000,001,World,world,
+5100,002,Africa,continent,
+5101,014,Eastern Africa,subregion,
+5102,017,Middle Africa,subregion,
+5103,015,Northern Africa,subregion,
+5104,018,Southern Africa,subregion,
+5105,011,Western Africa,subregion,
+5200,019,Americas,continent,
+5203,021,Northern America,subregion,
+5204,013,Central America,subregion,
+5206,029,Caribbean,subregion,
+5207,005,South America,subregion,
+5300,142,Asia,continent,
+5301,143,Central Asia,subregion,
+5302,030,Eastern Asia,subregion,
+5303,034,Southern Asia,subregion,
+5304,035,South-eastern Asia,subregion,
+5305,145,Western Asia,subregion,
+5400,150,Europe,continent,
+5401,151,Eastern Europe,subregion,
+5402,154,Northern Europe,subregion,
+5403,039,Southern Europe,subregion,
+5404,155,Western Europe,subregion,
+5500,009,Oceania,continent,
+5501,053,Australia and New Zealand,subregion,
+5502,054,Melanesia,subregion,
+5503,057,Micronesia,subregion,
+5504,061,Polynesia,subregion,
+5707,097,European Union (27),country group,
+5801,199,Least Developed Countries (LDCs),country group,
+5802,432,Land Locked Developing Countries (LLDCs),country group,
+5803,722,Small Island Developing States (SIDS),country group,
+5815,901,Low Income Food Deficit Countries (LIFDCs),country group,
+5817,902,Net Food Importing Developing Countries (NFIDCs),country group,

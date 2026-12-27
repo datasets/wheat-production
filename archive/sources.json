@@ -1,0 +1,8 @@
+{
+  "url": "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+  "file": "Production_Crops_Livestock_E_All_Data_(Normalized).csv",
+  "fileDate": "2025-12-23",
+  "retrieved": "2026-12-27",
+  "rowsKept": 27645,
+  "sha256": "f9a4254ad4dfbe00d8ae1ac09c12667b8b6e940e67584ee67e46ca8bcc400505"
+}
