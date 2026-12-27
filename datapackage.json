@@ -520,7 +520,7 @@
     },
     {
       "name": "growers",
-      "title": "China, India and Russia grow four in ten tonnes of the world's wheat",
+      "title": "China, India and Russia grow four tenths of the world's wheat",
       "description": "The ten countries with the largest wheat harvests in 2024, million tonnes. The world grew 798 million.",
       "resources": [
         "countries"
@@ -589,7 +589,7 @@
                   "labelFontSize": 13,
                   "labelLimit": 190,
                   "labelColor": "#111827",
-                  "labelExpr": "datum.label == 'United States of America' ? 'United States' : datum.label == 'Iran (Islamic Republic of)' ? 'Iran' : datum.label == 'Syrian Arab Republic' ? 'Syria' : datum.label == 'China, mainland' ? 'China' : datum.label"
+                  "labelExpr": "datum.label == 'United States of America' ? 'United States' : datum.label == 'Iran (Islamic Republic of)' ? 'Iran' : datum.label == 'Syrian Arab Republic' ? 'Syria' : datum.label == 'Russian Federation' ? 'Russia' : datum.label == 'Bolivia (Plurinational State of)' ? 'Bolivia' : datum.label == 'China, mainland' ? 'China' : datum.label"
                 }
               },
               "x": {
@@ -599,7 +599,7 @@
                 "scale": {
                   "domain": [
                     0,
-                    181
+                    200
                   ]
                 }
               },
@@ -649,7 +649,7 @@
                   "labelFontSize": 13,
                   "labelLimit": 190,
                   "labelColor": "#111827",
-                  "labelExpr": "datum.label == 'United States of America' ? 'United States' : datum.label == 'Iran (Islamic Republic of)' ? 'Iran' : datum.label == 'Syrian Arab Republic' ? 'Syria' : datum.label == 'China, mainland' ? 'China' : datum.label"
+                  "labelExpr": "datum.label == 'United States of America' ? 'United States' : datum.label == 'Iran (Islamic Republic of)' ? 'Iran' : datum.label == 'Syrian Arab Republic' ? 'Syria' : datum.label == 'Russian Federation' ? 'Russia' : datum.label == 'Bolivia (Plurinational State of)' ? 'Bolivia' : datum.label == 'China, mainland' ? 'China' : datum.label"
                 }
               },
               "x": {
@@ -659,7 +659,7 @@
                 "scale": {
                   "domain": [
                     0,
-                    181
+                    200
                   ]
                 }
               },
